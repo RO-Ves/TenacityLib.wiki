@@ -1,3 +1,4 @@
+# ITenacityModule
 Any modules made for Tenacity need to implement this interface. If you have a project setup with a reference to TenacityLib your intellisense should tell you what you need to do. If you do not make a proper project, this is the interface:
 ```csharp
 public interface ITenacityModule
